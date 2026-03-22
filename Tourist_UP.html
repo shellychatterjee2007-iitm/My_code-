@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UP</title>
+</head>
+    <style>
+     *{
+        margin: 1;
+        justify-content: center;
+        background-image: none;
+     }
+    #up{
+
+        width: 180px;
+        height: 100px;
+        align-items: left;
+        margin:0%
+    }
+    </style>
+    <style>
+    h1{
+        font-size: medium; color: maroon; text-align:left
+
+    }
+    #cs{
+        width: 180px;
+        height: 100px;
+        margin-left: 20px;
+    }
+    input::placeholder {
+        color: white;
+        opacity: 1;
+    }
+    .pics img {
+        height: 35vh;
+
+    }
+    .picture img {
+        height: 35vh;width: 30vw;
+
+    }
+    .txt{
+        border: dotted;
+        border-radius: 10%;
+        border-color: darkgrey;
+    }
+    .txt h1{
+        font-size: x-large; color: black; text-align:center
+    }
+    .txt h2{
+        font-size: medium; color: maroon; text-align:center
+    }    
+    .txt p {
+        font-size: medium;
+        color: rgb(249, 14, 14);
+        text-align: left;
+        padding: 10px;
+    }
+    .desc {
+        width: 45%;
+    }
+    .up{
+        display: flex;
+        width: 30%;
+        height: 35%;
+        border: dotted;
+        border-color: darkgrey;
+        border-radius: 10%;
+    }
+    </style>
+<body>
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: 10px 0; background-color: rgb(202, 235, 246);">
+        <!-- Logo -->
+        <img id="up" src="https://play-lh.googleusercontent.com/0G_Cf6vapDLSgLxPU2yn6Uc60SVY2kHLfZMyHIZQobp-EAD9rb8jdZ41Igwrh8CvIQ" alt="UPSTDC Logo">
+        <!-- Title -->
+        <h1 style="flex: 1; text-align: center; margin: 0 20px;">Uttar Pradesh State Tourism Development Corporation Limited (UPSTDC)</h1>
+        <!-- Cruise Booking -->
+        <div style="display: flex; flex-direction: column; align-items: center;">
+            <img id="cs" src="https://d28wu4rrwshdah.cloudfront.net/190424.jpg" alt="Logo">
+            <input type="text" placeholder="Book Your Cruise With Jalsa Cruise Lines" style="width: 200px; height: 30px; margin-top: 10px; background-color: orange; color: ghostwhite; font-size: medium;">
+        </div>
+        <!-- Location -->
+        <div style="display: flex; align-items: center; gap: 8px;">
+            <img src="https://www.iconpacks.net/icons/2/free-location-icon-2955-thumb.png" alt="Location Icon" style="width: 30px; height: 30px;">
+            <h3 style="color:black; margin: 0;">Vipin Khand, Gomti Nagar, Lucknow, Uttar Pradesh-226010</h3>
+        </div>
+    </div>
+    <div style="display: flex; align-items: center; gap: 8px; padding: 10px 0; background-color: rgb(188, 137, 49); justify-content: flex-start;">
+        <input type="button" value="Home" style="background-color: rgb(188, 137, 49); color: white; border: none; padding: 10px 20px; font-size: medium; cursor: pointer;">
+        <div style="position: relative;">
+            <input type="checkbox" id="about-dropdown" style="display: none;">
+            <label for="about-dropdown" style="background-color: rgb(188, 137, 49); color: white; border: none; padding: 10px 20px; font-size: medium; cursor: pointer; display: flex; align-items: center; user-select: none;">
+                About Us <span style="margin-left: 6px; font-size: 14px;">&#9662;</span>
+            </label>
+            <div class="dropdown-content" style="display: none; position: absolute; left: 0; top: 100%; background: white; min-width: 140px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); z-index: 100;">
+               <a href="1">UPSTDC</a>
+               <br><br>
+               <a href="2">Chairman's Message</a>
+               <br><br>
+               <a href="3">Contact</a>
+            </div>
+            <style>
+                #about-dropdown:checked + label + .dropdown-content {
+                    display: block !important;g
+                }
+            </style>
+        </div>
+    </div>
+    <div class="pics" style="padding: 20px; position: relative; display: flex; justify-content: space-between; align-items: flex-start;">
+        <img src="https://static.langimg.com/nbt/thumb/124806321/ram-mandir.jpg?imgsize=215944&width=1600&height=900&resizemode=75" alt="Ram Mandir">
+        <img src="https://copilot.microsoft.com/th/id/BCO.bc8f2bcc-391c-458b-8a1f-b6d57d2b370c.png" alt="Uttar" >
+        <img src="https://kashiyatra.in/wp-content/uploads/2023/03/evening-ganga-aarti-dashashwamedh-ghat-4.jpg" alt="Ganga">
+        <img src="https://copilot.microsoft.com/th/id/BCO.807a424c-9cc1-4f05-8746-a7a287645c6b.png"alt="Pradesh">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_zekjuM1a3mWD5DnMlquFcIW9w4rb6DnZPA&s" alt="Third Image">
+    </div>
+    <div class = "picture" style="padding: 20px; position: relative; display: flex; justify-content: space-between; align-items: flex-start;">
+        <img src="https://hblimg.mmtcdn.com/content/hubble/img/agra/mmt/activities/t_ufs/m_activities-agra-taj-mahal_l_400_640.jpg" alt="taj">
+        <img src="https://www.godigit.com/content/dam/godigit/directportal/en/mathura.jpg" alt="mathura">
+        <img src="https://www.trawell.in/admin/images/upload/16922032Gwalior_Main.jpg" alt="jhasi">
+
+    </div>   
+    <div class="txt" style="padding: 20px; position: relative; display:flex; justify-content: space-between; align-items: flex-start;">
+        <img src="https://www.upstdc.co.in/Content/assets/img/about/about-5-1.jpg" alt="uu">
+        <img src="https://www.upstdc.co.in/Content/assets/img/about/about-5-2.jpg" alt="ii">
+        <div class="desc" style="display: flex; flex-direction: column; align-items: center; gap: 10px;">
+            <h2>The Heritage Arc - Uttar Pradesh</h2>
+            <h1>Embedded in the heart of India is Uttar Pradesh</h1>
+            <p>Embedded in the heart of India is Uttar Pradesh, a land where cultures have evolved and religions have emerged. The greatness of Uttar Pradesh lies not only in this confluence but also in the emergence of cultural and religious traditions along some of the greatest rivers in the Indian subcontinent, the Ganga and the Yamuna.</p>
+            <p><img src="https://www.upstdc.co.in/Content/assets/img/about/card-img-5-1.jpg" alt="Card Image" width="60%"><h2> Experience the Majesty of Heritage, Spirituality, and Adventure</h2></p>
+            <button style="background-color: rgb(188, 137, 49); color: white; border: none; padding: 10px 20px; font-size: medium; cursor: pointer;">Explore More</button>
+        </div>
+    </div>
+    <div class="up" >
+        <img src="https://www.upstdc.co.in/Content/assets/img/about/about-5-3.jpg" alt="imgage">
+    </div>
+</body>
+</html>
